@@ -2,9 +2,9 @@
 
 [![Run on Apify](https://img.shields.io/badge/Run%20on-Apify-0b57d0)](https://apify.com/automationnation/youtube-transcript-scraper)
 
-YouTube Transcript Scraper is an Apify Actor that returns the transcript of any YouTube video as plain text and timestamped segments, in any caption language, with the title, channel, views and duration. It accepts video, Shorts, channel and playlist URLs, costs $1.50 per 1,000 transcripts and charges nothing for videos without captions.
+YouTube Transcript Scraper is an Apify Actor that returns the transcript of any YouTube video as plain text and timestamped segments, in any caption language, with the title, channel, views and duration. It accepts video, Shorts, channel and playlist URLs, costs $1 per 1,000 transcripts and charges nothing for videos without captions.
 
-**Price:** $1.50 per 1,000 transcripts ($1.20 on Gold and above) · **Run it:** [https://apify.com/automationnation/youtube-transcript-scraper](https://apify.com/automationnation/youtube-transcript-scraper) · **Guide:** [https://retracn.github.io/automationnation-actors/youtube-transcript-scraper/](https://retracn.github.io/automationnation-actors/youtube-transcript-scraper/)
+**Price:** $1 per 1,000 transcripts ($0.70 on Gold and above) · **Run it:** [https://apify.com/automationnation/youtube-transcript-scraper](https://apify.com/automationnation/youtube-transcript-scraper) · **Guide:** [https://retracn.github.io/automationnation-actors/youtube-transcript-scraper/](https://retracn.github.io/automationnation-actors/youtube-transcript-scraper/)
 
 ## Quick facts
 
@@ -12,7 +12,7 @@ YouTube Transcript Scraper is an Apify Actor that returns the transcript of any 
 - Using youtube-transcript-api? The open-source youtube-transcript-cloud package (github.com/retracn/youtube-transcript-cloud) keeps its interface and runs on this Actor, so it works from AWS, GCP and other servers without RequestBlocked errors.
 - Videos, Shorts, channels and playlists (latest 15 videos).
 - Manual captions first, then auto-generated; best-effort translation.
-- Price: $1.50 per 1,000 transcripts; videos without captions are free.
+- Price: $1 per 1,000 transcripts; videos without captions are free.
 - Channels on autopilot: with Only new videos on, a scheduled run transcribes each new upload from a channel or playlist once. Guide: https://retracn.github.io/automationnation-actors/guides/auto-transcribe-youtube-channel/
 - Node.js on Vercel, Lambda or Render? The open-source youtube-transcript-cloud package (github.com/retracn/youtube-transcript-cloud-js) keeps the youtube-transcript npm API and errors and runs on this Actor, so transcripts work in production.
 
@@ -114,7 +114,7 @@ Yes. Add the channel URL, turn on Only new videos and schedule it daily: each ru
 ## More from AutomationNation
 
 - [AI Visibility Tracker](https://apify.com/automationnation/ai-visibility-tracker) — $0.05 per answer checked ($0.04 on Gold) + $0.50 per optional report · [GitHub examples](https://github.com/retracn/ai-visibility-tracker)
-- [Google Jobs Scraper](https://apify.com/automationnation/google-jobs-scraper) — $2 per 1,000 jobs ($1.50 on paid plans) + $0.03 per search · [GitHub examples](https://github.com/retracn/google-jobs-scraper)
+- [Google Jobs Scraper](https://apify.com/automationnation/google-jobs-scraper) — $3.50 per 1,000 jobs from 21 Dec 2026 ($2 until then; $2.75 on Gold and above) + $0.03 per search · [GitHub examples](https://github.com/retracn/google-jobs-scraper)
 - [Google Shopping Scraper](https://apify.com/automationnation/google-shopping-scraper) — $1 per 1,000 products ($0.80 on Gold and above) · [GitHub examples](https://github.com/retracn/google-shopping-scraper)
 - [Google Flights Scraper](https://apify.com/automationnation/google-flights-scraper) — $0.20 per 1,000 flights ($0.16 on Gold and above) · [GitHub examples](https://github.com/retracn/google-flights-scraper)
 - [Google Hotels Scraper](https://apify.com/automationnation/google-hotels-scraper) — $1 per 1,000 hotels ($0.80 on Gold and above) · [GitHub examples](https://github.com/retracn/google-hotels-scraper)
